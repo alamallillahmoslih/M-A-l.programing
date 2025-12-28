@@ -1,0 +1,135 @@
+.page {
+  
+  display: flex;
+  justify-content: space-between;
+  
+    
+}
+
+.page a{
+text-decoration: none;
+color: #FFEDED;
+font-size: 20px;
+background-color: #253F7E;
+border-radius: 155px;
+padding: 3px 5px;
+transform: translateZ(100px);
+border: 4px solid ;
+border-color: #DEC1FF;
+}
+
+.icon{
+  height:100px;
+  width: 100px;
+  border-radius: 50px 50px 0px 0px;
+  
+}
+
+.container{
+  
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #5AACFF;
+
+    border: 2px solid #000000
+}
+.container a {
+  
+  margin: 0px 10px;
+  
+}
+.con2{
+  
+  height: 250px;
+  width: 962.9px;
+  
+  background-color: #EBE7E3;
+
+  display: flex;
+  align-items: flex-start 0px;
+  gap: 100px;
+  padding-top: 10px;
+ 
+  
+}
+.iconB{
+  
+  height: 70px;
+  width: 90px;
+  transform: translateX(20px);
+border-radius: 40px;
+background: 4px;
+
+
+
+
+  
+}
+ 
+.about-me p{
+
+padding-right: 200px;
+margin: 100px;
+color: #000000;
+position: absolute;
+top: 6%;
+left: -6%;
+border-color: #13195C;
+}
+.any{
+  
+  
+  background-color: #9396C2;
+  
+  
+}
+.app-con {
+  
+  background-color: #F4EAE5;
+border-radius: 0px 0px 50px 50px;
+
+}
+
+  
+  
+  
+  
+
+
+.app1 {
+  
+  height: 500px;
+  
+  border-radius: 15px;
+  outline: none;
+  border: 10px;
+  border: non;
+  
+  
+  
+}
+
+.dow1{
+
+
+  
+  
+}
+.dow-icon{
+  
+  height: 70px;
+
+  
+}
+.all{
+  
+    
+text-align: center;
+background-color: #C6CAF1;
+border-radius: 20px;
+}
+
+  
+
+
